@@ -1,33 +1,31 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_riverpod/legacy.dart';
+import 'package:lotus/notifiers/ThemeNotifier.dart';
+import 'package:lotus/pages/MainScreen.dart';
 import 'package:lotus/pages/homepage/HomePage.dart';
 import 'package:lotus/theme/LotusTheme.dart';
 
 void main() {
-  runApp(MyApp());
+  runApp(const ProviderScope(child: MyApp()));
 }
 
-class MyApp extends StatelessWidget {
+class MyApp extends ConsumerWidget {
 
-  final ValueNotifier<ThemeMode> _notifier = ValueNotifier(ThemeMode.light);
-
-  final _getThemeMode = (mode) => mode == ThemeMode.light ? ThemeMode.dark : ThemeMode.light;
+  const MyApp({super.key});
 
   // This widget is the root of your application.
   @override
-  Widget build(BuildContext context) {
-    return ValueListenableBuilder<ThemeMode>(
-        valueListenable: _notifier,
-        builder: (_, mode, _) {
-          return MaterialApp(
-            title: 'Flutter Demo',
-            theme: LotusTheme.lightTheme,
-            darkTheme: LotusTheme.lightTheme,
-            themeMode: _getThemeMode(mode),
-            home: HomePage(),
-          );
-        }
+  Widget build(BuildContext context, WidgetRef ref) {
+
+    final themMode = ref.watch(themeProvider); // watch for theme state
+
+    return MaterialApp(
+        title: 'Flutter Demo',
+        theme: LotusTheme.lightTheme,
+        darkTheme: LotusTheme.darkTheme,
+        themeMode: themMode,
+        home: MainScreen(),
     );
-
-
   }
 }
