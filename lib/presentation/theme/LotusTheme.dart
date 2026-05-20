@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:lotus/theme/LotusColors.dart';
+import 'package:lotus/presentation/theme/LotusColors.dart';
 
 class LotusTheme {
 

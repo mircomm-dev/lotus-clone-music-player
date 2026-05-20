@@ -15,15 +15,12 @@
 // }
 
 
-import 'package:lotus/domain_layer/repo_contracts/IYoutubeRepository.dart';
+import 'package:lotus/domain/repoContracts/IYoutubeRepository.dart';
 
 class YoutubeUseCase {
   final IYoutubeRepository youtubeRepository;
 
   YoutubeUseCase(this.youtubeRepository);
 
-  Future<String> getVideoByKeyword(String query) {
-    final response = youtubeRepository.getVideosByKeyword(query);
-    return response;
-  }
+
 }

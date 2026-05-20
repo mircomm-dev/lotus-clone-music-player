@@ -1,10 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:lotus/pages/MusicPlayer.dart';
-import 'package:lotus/pages/SettingsPage/SettingsPage.dart';
-import 'package:lotus/pages/homepage/HomePage.dart';
-import 'package:lotus/pages/playlist-page/PlaylistPage.dart';
-import 'package:lotus/pages/search-page/SearchPage.dart';
-import 'package:lotus/theme/LotusIcons.dart';
+import 'package:lotus/presentation/pages/SettingsPage/SettingsPage.dart';
+import 'package:lotus/presentation/pages/homepage/HomePage.dart';
+import 'package:lotus/presentation/pages/playlist-page/PlaylistPage.dart';
+import 'package:lotus/presentation/pages/search-page/SearchPage.dart';
+import 'package:lotus/presentation/theme/LotusIcons.dart';
 
 class MainScreen extends StatefulWidget {
 
@@ -18,8 +17,8 @@ class _MainScreenState extends State<MainScreen>{
   int _selectedIndex = 0;
 
   final List<Widget> _pages = [
-    const MyMusicPlayer(),
-    const SearchPage(),
+    const HomePage(),
+    SearchPage(),
     const PlaylistPage(),
     const SettingsPage()
   ];

@@ -1,10 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod/legacy.dart';
 import 'package:lotus/notifiers/ThemeNotifier.dart';
-import 'package:lotus/pages/MainScreen.dart';
-import 'package:lotus/pages/homepage/HomePage.dart';
-import 'package:lotus/theme/LotusTheme.dart';
+import 'package:lotus/presentation/pages/MainScreen.dart';
+import 'package:lotus/presentation/theme/LotusTheme.dart';
 
 void main() {
   runApp(const ProviderScope(child: MyApp()));

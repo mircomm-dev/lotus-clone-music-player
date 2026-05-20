@@ -3,6 +3,14 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:lotus/notifiers/ThemeNotifier.dart';
 
 class HomePage extends ConsumerWidget {
+  /*
+  * TODO: Implement the complete state with riverpod
+  * Things to implement:
+  *   - Show last 4 playlists played --> save in db?
+  *   - Show last 5-10 songs recently downloaded or played --> save in db
+  *   - Remove settings button from bottomBar and add it to the homepage as as settings icon at the top right corner of the screen
+  *   -
+  * */
 
   const HomePage({ super.key });
 
