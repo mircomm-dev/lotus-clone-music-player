@@ -13,7 +13,6 @@ class SongTile extends StatelessWidget {
     super.key, required this.song, this.onTap, this.onMorePressed
   });
 
-
   @override
   Widget build(BuildContext context) {
     return InkWell(
@@ -48,7 +47,13 @@ class SongTile extends StatelessWidget {
                   )
                 ],
               ),
-            )
+            ),
+
+            // 3 dots icon
+            IconButton(
+              icon: const Icon(Icons.more_vert, color: Colors.grey),
+              onPressed: onMorePressed ?? () { /* Default action if none passed */ },
+            ),
           ],
         )
       )

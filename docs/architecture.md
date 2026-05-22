@@ -24,7 +24,7 @@ Download pipeline
   └─ Progress reported 0.0 → 1.0 via DownloadNotifier
       │
       ▼
-Song stored in local DB (sqlite / hive)
+Song stored in local DB (sqflite / SQLite)
       │
       ▼
 Audio player (just_audio) loads local file path
@@ -245,7 +245,7 @@ Downloaded songs need to persist across app restarts. Two pieces of data must be
 1. **The audio file** — written to `getApplicationDocumentsDirectory()/lotus/audio/` by `YoutubeRepository`.
 2. **The song metadata** — title, artist, imageUrl, localPath, duration stored in a local database.
 
-Recommended approach: **Hive** (fast, no native dependencies, Flutter-first). Each `Song` becomes a `HiveObject`. The `DownloadsPlaylist` is just all boxes of type `Song`.
+Recommended approach: **SQLite via `sqflite`**. See `storage.md` for the full schema (`songs`, `playlists`, `playlist_songs`) and `DatabaseHelper` / `SongDao` setup.
 
 ---
 
@@ -270,7 +270,7 @@ A persistent `MiniPlayer` widget sits above the `BottomNavigationBar` and shows 
 | `youtube_explode_dart` | YouTube search + audio stream resolution | Installed, partially wired |
 | `just_audio` | Local file audio playback | Commented out in pubspec |
 | `path_provider` | Resolve documents directory | Commented out in pubspec |
-| `hive` / `hive_flutter` | Local song metadata persistence | Not yet added |
+| `sqflite` | Local song metadata persistence | Not yet added |
 
 To enable the download and playback features, uncomment `just_audio`, `path_provider`, and `on_audio_query` in `pubspec.yaml` and run `flutter pub get`.
 
@@ -300,7 +300,7 @@ To enable the download and playback features, uncomment `just_audio`, `path_prov
 3. Replace mock in `SearchSongUseCase` with real repo call
 4. Uncomment and connect `DownloadNotifier` — add download button to `SongTile`
 5. Add `path_provider` and set up the download directory
-6. Add `hive` for song metadata persistence
+6. Add `sqflite` and set up `DatabaseHelper` + `SongDao` for song metadata persistence
 7. Add `just_audio` and implement `PlayerNotifier` + `MiniPlayer` widget
 8. Implement `PlaylistPage` (show downloaded songs)
 9. Implement `SettingsPage` (theme toggle, storage info)

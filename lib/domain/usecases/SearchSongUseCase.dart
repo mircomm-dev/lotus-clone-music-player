@@ -11,9 +11,9 @@ class SearchSongUseCase {
     }
 
     final response = <Song>[
-      Song("If I Had a Gun", "Noel Gallagher", "fake-url-if-i-had-a-gun", null, "3:45"),
-      Song("What do you know", "Two doors cinema club", "fake-url-what-do-you-know", null, "4.13"),
-      Song("Numb", "Linkin Park", "fake-url-numb", null, "10.54")
+      Song("1", "If I Had a Gun", "Noel Gallagher", "fake-url-if-i-had-a-gun", null, "3:45"),
+      Song("2", "What do you know", "Two doors cinema club", "fake-url-what-do-you-know", null, "4.13"),
+      Song("3", "Numb", "Linkin Park", "fake-url-numb", null, "10.54")
     ];
 
     // Future.delayed(const Duration(seconds: 2), () => 'Large Latte');
