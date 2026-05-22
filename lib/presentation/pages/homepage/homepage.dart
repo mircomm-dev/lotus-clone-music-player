@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:lotus/domain/entities/Playlist.dart';
-import 'package:lotus/notifiers/ThemeNotifier.dart';
-import 'package:lotus/presentation/pages/homepage/widgets/PlaylistTile.widget.dart';
+import 'package:lotus/notifiers/theme.notifier.dart';
+import 'package:lotus/presentation/pages/homepage/widgets/playlist-tile.widget.dart';
 
 class HomePage extends ConsumerWidget {
   /*

@@ -2,9 +2,9 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:lotus/presentation/pages/search-page/widgets/SongTile.widget.dart';
-import 'package:lotus/presentation/pages/search-page/notifiers/SearchPageState.dart';
-import 'package:lotus/presentation/pages/search-page/notifiers/SearchPage_state_provider.dart';
+import 'package:lotus/core/widgets/song-tile.widget.dart';
+import 'package:lotus/presentation/pages/search-page/notifiers/search-page.state.dart';
+import 'package:lotus/presentation/pages/search-page/notifiers/search-page.state_provider.dart';
 
 @immutable
 class SearchPage extends ConsumerWidget {

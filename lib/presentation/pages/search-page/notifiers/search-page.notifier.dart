@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/legacy.dart';
 import 'package:lotus/core/state/HttpResourceState.dart';
 import 'package:lotus/domain/usecases/SearchSongUseCase.dart';
-import 'package:lotus/presentation/pages/search-page/notifiers/SearchPageState.dart';
+import 'package:lotus/presentation/pages/search-page/notifiers/search-page.state.dart';
 
 class SearchPageNotifier extends StateNotifier<SearchPageState> {
 

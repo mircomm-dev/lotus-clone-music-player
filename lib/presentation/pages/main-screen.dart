@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:lotus/presentation/pages/SettingsPage/SettingsPage.dart';
-import 'package:lotus/presentation/pages/homepage/HomePage.dart';
-import 'package:lotus/presentation/pages/playlist-page/PlaylistPage.dart';
-import 'package:lotus/presentation/pages/search-page/SearchPage.dart';
-import 'package:lotus/presentation/theme/LotusIcons.dart';
+import 'package:lotus/presentation/pages/settings-page/settings-page.dart';
+import 'package:lotus/presentation/pages/homepage/homepage.dart';
+import 'package:lotus/presentation/pages/playlist-page/playlist-page.dart';
+import 'package:lotus/presentation/pages/search-page/search-page.dart';
+import 'package:lotus/presentation/theme/lotus-icons.dart';
 
 class MainScreen extends StatefulWidget {
 
