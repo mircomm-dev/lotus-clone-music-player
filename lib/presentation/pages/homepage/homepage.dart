@@ -1,3 +1,4 @@
+import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:lotus/domain/entities/Playlist.dart';
@@ -13,7 +14,7 @@ class HomePage extends ConsumerWidget {
   *   - Remove settings button from bottomBar and add it to the homepage as as settings icon at the top right corner of the screen
   * */
 
-  const HomePage({ super.key });
+  const HomePage({ super.key,  });
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {

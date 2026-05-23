@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:lotus/presentation/pages/music-player/music-player.screen.dart';
 import 'package:lotus/presentation/pages/settings-page/settings-page.dart';
 import 'package:lotus/presentation/pages/homepage/homepage.dart';
 import 'package:lotus/presentation/pages/playlist-page/playlist-page.dart';
@@ -20,14 +21,16 @@ class _MainScreenState extends State<MainScreen>{
     const HomePage(),
     SearchPage(),
     const PlaylistPage(),
-    const SettingsPage()
+    MusicPlayerScreen()
+    // const SettingsPage()
   ];
 
   static final List<BottomNavigationBarItem> _bottomBarOptions = <BottomNavigationBarItem>[
     BottomNavigationBarItem(icon: LotusIcons.home, label: 'Home'),
     BottomNavigationBarItem(icon: LotusIcons.search, label: 'Search',),
     BottomNavigationBarItem(icon: LotusIcons.list, label: 'Playlists'),
-    BottomNavigationBarItem(icon: LotusIcons.settings, label: 'Settings'),
+    BottomNavigationBarItem(icon: Icon(Icons.music_note), label: 'Player'),
+    // BottomNavigationBarItem(icon: LotusIcons.settings, label: 'Settings'),
   ];
 
   void _onItemTapped(int index) {

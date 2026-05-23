@@ -19,7 +19,7 @@ class MyApp extends ConsumerWidget {
     final themMode = ref.watch(themeProvider); // watch for theme state
 
     return MaterialApp(
-        title: 'Flutter Demo',
+        title: 'Tulip music player',
         theme: LotusTheme.lightTheme,
         darkTheme: LotusTheme.darkTheme,
         themeMode: themMode,
