@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:lotus/notifiers/theme.notifier.dart';
+import 'package:lotus/presentation/notifiers/theme.notifier.dart';
 import 'package:lotus/presentation/pages/main-screen.dart';
 import 'package:lotus/presentation/theme/lotus-theme.dart';
 
