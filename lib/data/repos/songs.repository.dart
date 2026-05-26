@@ -14,7 +14,6 @@ class SongsRepository extends DatabaseRepository {
   // getPlaylistsSong() async {
   //   await pickAudioFile();
   // }
-  //
 
   Future<List<SongEntity>> getSongsByPlaylistId(int playlistId) async {
     final db = await dbHelper.database;
@@ -28,6 +27,7 @@ class SongsRepository extends DatabaseRepository {
 
     final dbOutput = await db.rawQuery(query, [playlistId]);
     final response = dbOutput.map((item) => SongEntity.fromJson(item)).toList();
+    // TODO: it should be remapped to an object of the domain layer. We can't have dependencies from the data layer inside the domain one
     return response;
   }
 }
