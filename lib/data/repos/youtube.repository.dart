@@ -1,14 +1,7 @@
-/* import 'dart:io';
-
-import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'dart:io';
 import 'package:lotus/domain/repoContracts/IYoutubeRepository.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:youtube_explode_dart/youtube_explode_dart.dart';
-
-// Dependency injection container hook for repo layer mapping instance
-final youtubeRepository = Provider<IYoutubeRepository>((ref) {
-  return const YoutubeRepository();
-});
 
 class YoutubeRepository implements IYoutubeRepository {
 
@@ -68,4 +61,3 @@ class YoutubeRepository implements IYoutubeRepository {
   }
 }
 
-*/

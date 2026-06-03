@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:lotus/core/state/HttpResourceState.dart';
-import 'package:lotus/domain/entities/Song.dart';
+import 'package:lotus/domain/entities/song.db-output.dart';
+import 'package:lotus/domain/models/song.output-model.dart';
 
 @immutable
 class SearchPageState extends HttpResourceState {
 
-  final List<Song> songs; // this should not be final
+  final List<SongOutputModel> songs; // this should not be final
 
   const SearchPageState({
     required this.songs, required super.status, super.errorMessage
@@ -23,10 +24,9 @@ class SearchPageState extends HttpResourceState {
   SearchPageState copyWith({
     HttpResourceStatus? status,
     SearchController? keyword,
-    List<Song>? songs,
+    List<SongOutputModel>? songs,
     String? errorMessage
   }) {
-
     return SearchPageState(
       status: status ?? this.status,
       songs: songs ?? this.songs,

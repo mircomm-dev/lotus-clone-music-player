@@ -19,13 +19,13 @@ class DatabaseHelper {
       return _database!;
     }
 
-    _database = await _initDB(_dbName);
+    _database = await _initDB();
     return _database!;
   }
 
-  Future<Database> _initDB(String filePath) async {
+  Future<Database> _initDB() async {
     final databasePath = await getDatabasesPath();
-    final path = join(databasePath, filePath);
+    String path = join(databasePath, _dbName);
 
     return await openDatabase(
       path,
@@ -39,8 +39,6 @@ class DatabaseHelper {
   }
 
   static Future _createDB(Database database, int version) async {
-    // Use the migration manager to apply all migrations from version 0
-    // This will run the InitialSchema migration (version 1) first
     await instance._migrationManager.migrate(database, 0, version);
   }
 

@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:lotus/domain/entities/Song.dart';
+import 'package:lotus/domain/entities/song.db-output.dart';
+import 'package:lotus/domain/models/song.output-model.dart';
 
 class SongTile extends StatelessWidget {
 
-  final Song song;
+  final SongOutputModel song;
   final VoidCallback? onTap;
   final VoidCallback? onMorePressed;
 
@@ -39,7 +40,7 @@ class SongTile extends StatelessWidget {
                   Row(
                     children: [
                       Expanded(
-                        child: Text(song.artist, maxLines: 1, overflow: TextOverflow.ellipsis)
+                        child: Text(song.artist ?? "Unknown", maxLines: 1, overflow: TextOverflow.ellipsis)
                       )
                     ],
                   )

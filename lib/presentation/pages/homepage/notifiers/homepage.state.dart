@@ -1,10 +1,12 @@
 
-import 'package:lotus/domain/entities/Playlist.dart';
-import 'package:lotus/domain/entities/Song.dart';
+import 'package:lotus/domain/entities/playlist.db-output.dart';
+import 'package:lotus/domain/entities/song.db-output.dart';
+import 'package:lotus/domain/models/playlist.output-model.dart';
+import 'package:lotus/domain/models/song.output-model.dart';
 
 class HomePageState {
-  final List<Playlist>? latestPlaylists; // TODO: to be retrieved from db
-  final List<Song>? latestSongs; // TODO: to be retrieved from db
+  final List<PlaylistOutputModel>? latestPlaylists;
+  final List<SongOutputModel>? latestSongs;
 
   HomePageState({
     this.latestPlaylists, this.latestSongs
@@ -18,8 +20,8 @@ class HomePageState {
   }
 
   HomePageState copyWith({
-    List<Playlist>? latestPlaylists,
-    List<Song>? latestSongs
+    List<PlaylistOutputModel>? latestPlaylists,
+    List<SongOutputModel>? latestSongs
   }) {
     return HomePageState(
         latestPlaylists: latestPlaylists ?? this.latestPlaylists,

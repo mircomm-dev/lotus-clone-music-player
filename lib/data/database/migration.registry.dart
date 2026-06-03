@@ -12,7 +12,7 @@
 library;
 
 import 'package:lotus/data/database/migrations/migration.base.dart';
-import 'package:lotus/data/database/migrations/0001_initial-schema.dart';
+import 'package:lotus/data/database/migrations/initial-schema.migration-v1.dart';
 
 /// Returns all available migrations in execution order.
 ///
